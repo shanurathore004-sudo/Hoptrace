@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hoptrace · Tracking link tester</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="12" cy="6" r="2.5"/><circle cx="19" cy="12" r="2.5"/><path d="M6.8 10.4 10.2 7.6M13.8 7.6l3.4 2.8" fill="none" stroke-width="1.8"/></svg>
+        Hoptrace
+      </a>
+      <span id="proxyPill" class="pill"></span>
+    </header>
+
+    <form id="testForm" class="card" autocomplete="off">
+      <input id="urlInput" type="text" aria-label="Tracking link" placeholder="Paste a tracking link" spellcheck="false">
+      <div class="row">
+        <select id="device" aria-label="Operating system"></select>
+        <select id="country" aria-label="Country"></select>
+        <input id="city" type="text" aria-label="City" placeholder="City (optional)" hidden>
+        <button id="submitBtn" class="primary" type="submit">Test</button>
+      </div>
+    </form>
+
+    <nav id="hopPath" class="hop-path" aria-label="Redirect path" hidden></nav>
+    <p id="status" class="status" hidden></p>
+    <section id="result" class="card" hidden></section>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
