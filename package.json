@@ -8,8 +8,8 @@
     "node": ">=20"
   },
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "node --watch src/server.js",
+    "start": "node src/local-server.js",
+    "dev": "node --watch src/local-server.js",
     "check-proxy": "node src/check-proxy.js"
   }
 }
